@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,why
+1,meal,22.00,REJECTED,only alcohol
+2,software,480.00,MANUAL_REVIEW,over 200
+3,accommodation,110.00,APPROVED,under 120 per night
+4,meal,60.00,APPROVED,client meal under 80
+5,services,150.00,APPROVED,hotel sells a meeting room and not a stay
+6,meal,25.00,APPROVED,under 30
+7,software,80.00,APPROVED,seller is called Travel Tech but sells a license
+8,meal,18.00,MANUAL_REVIEW,same document as claim 23
+9,meal,95.00,REJECTED,client meal over 80
+10,equipment|other,90.00,REJECTED,claim says headset and document shows a game controller and a video game
+11,services,60.00,MANUAL_REVIEW,no clear purpose
+12,equipment,200.00,APPROVED,exactly 200
+13,transport,10.00,MANUAL_REVIEW,claim 30 and document 10
+14,software,49.00,APPROVED,under 200
+15,equipment,-20.00,MANUAL_REVIEW,credit note
+16,accommodation,115.00,APPROVED,under 120 per night
+17,accommodation,140.00,APPROVED,room is 110 per night and the rest is dinner and parking
+18,equipment,450.00,MANUAL_REVIEW,over 200
+19,meal,24.80,APPROVED,under 30
+20,transport,14.00,APPROVED,business taxi despite typos
+21,services,40.00,MANUAL_REVIEW,same document as claim 25
+22,accommodation,300.00,REJECTED,150 per night
+23,meal,18.00,MANUAL_REVIEW,same document as claim 8
+24,transport,9.00,APPROVED,public transport
+25,services,40.00,MANUAL_REVIEW,same document as claim 21
+26,services,150.00,APPROVED,course is the larger item
+27,services,100.00,APPROVED,under 200
+28,meal,40.00,REJECTED,over 30 without a client
+29,other,45.00,MANUAL_REVIEW,no clear purpose
+30,equipment,530.00,MANUAL_REVIEW,over 200 and laptop is the largest item
+31,services,35.00,APPROVED,coworking under 200
+32,transport,12.00,APPROVED,public transport
+33,transport,12.00,MANUAL_REVIEW,taxi at 03:10 on a Saturday for a meeting
+34,equipment,150.00,APPROVED,under 200
+35,software,-12.00,MANUAL_REVIEW,credit note for claim 38
+36,services,120.00,APPROVED,car dealership rents out a room
+37,transport,59.90,APPROVED,public transport
+38,software,12.00,APPROVED,under 200
+39,transport,30.00,APPROVED,public transport
+40,meal,6.00,APPROVED,under 30

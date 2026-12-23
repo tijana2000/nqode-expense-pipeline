@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document contains only alcohol (Draft beer 0.5 l, Plum brandy 0.03 l), not reimbursed (rule 5)."
+2,software,480.00,MANUAL_REVIEW,"480.00 EUR for equipment, software or services is over the 200.00 EUR limit for automatic approval (rule 4). Reviewer should check whether the purchase was needed and approved in advance."
+3,accommodation,110.00,APPROVED,One night accommodation for conference in Belgrade. 110.00 EUR per night is within the 120.00 EUR limit (rule 3).
+4,meal,60.00,APPROVED,Lunch at Terasa Restaurant with client Omega Ltd. 60.00 EUR is within the 80.00 EUR limit for a meal with client Omega Ltd (rule 1).
+5,services,150.00,APPROVED,Conference room rental for a client presentation. 150.00 EUR is within the 200.00 EUR limit for services (rule 4).
+6,meal,25.00,APPROVED,"Lunch during the workday containing pasta, salad, and lemonade. 25.00 EUR is within the 30.00 EUR limit for a meal (rule 1)."
+7,software,80.00,APPROVED,Project management software license for 1 year. 80.00 EUR is within the 200.00 EUR limit for software (rule 4).
+8,meal,18.00,MANUAL_REVIEW,"The same document is also attached to claim 23 (rule 9). Reviewer should check which of these claims is valid, so that the expense is paid only once."
+9,meal,95.00,REJECTED,95.00 EUR is over the 80.00 EUR limit for a meal with client Delta Ltd (rule 1).
+10,equipment,90.00,REJECTED,"The claim describes a headset, but the document lists a game controller and a video game; personal items are not reimbursed (Wireless game controller, Video game, sports simulation, rule 6)."
+11,services,60.00,MANUAL_REVIEW,"The claim says misc and the document states Services as agreed, making it unclear what was purchased (unclear business purpose, rule 7). Reviewer should check with the employee what was bought and for which business need."
+12,equipment,200.00,APPROVED,Bought a keyboard and mouse for work. 200.00 EUR is within the 200.00 EUR limit for equipment (rule 4).
+13,transport,10.00,MANUAL_REVIEW,"The claim asks for 30.00 EUR, but the document shows 10.00 EUR (rule 8). Reviewer should check whether the claim should be corrected to the document amount or a receipt is missing."
+14,software,49.00,APPROVED,Bought a single seat icon pack license. 49.00 EUR is within the 200.00 EUR limit for software (rule 4).
+15,equipment,-20.00,MANUAL_REVIEW,"This is a credit note for -20.00 EUR (rule 10). Reviewer should check which earlier purchase it refunds, because no matching claim is in this batch."
+16,accommodation,115.00,APPROVED,Hotel accommodation in Vienna for a trade fair. 115.00 EUR per night is within the 120.00 EUR limit (rule 3).
+17,accommodation,140.00,APPROVED,"Single room, dinner, and parking for a business trip to Belgrade. 110.00 EUR per night is within the 120.00 EUR limit (rule 3); 20.00 EUR is within the 30.00 EUR limit for a meal (rule 1)."
+18,equipment,450.00,MANUAL_REVIEW,"450.00 EUR for equipment, software or services is over the 200.00 EUR limit for automatic approval (rule 4). Reviewer should check whether the purchase was needed and approved in advance."
+19,meal,24.80,APPROVED,Lunch with client Muller GmbH. 24.80 EUR is within the 80.00 EUR limit for a meal with client Muller GmbH (rule 1).
+20,transport,14.00,APPROVED,Taxi ride for a meeting with a client. The taxi ride was for business (rule 2).
+21,services,40.00,MANUAL_REVIEW,"The same document is also attached to claim 25 (rule 9). Reviewer should check which of these claims is valid, so that the expense is paid only once."
+22,accommodation,300.00,REJECTED,150.00 EUR per night is over the 120.00 EUR limit (rule 3).
+23,meal,18.00,MANUAL_REVIEW,"The same document is also attached to claim 8 (rule 9). Reviewer should check which of these claims is valid, so that the expense is paid only once."
+24,transport,9.00,APPROVED,Airport bus ticket in Budapest. Public transport is always approved (rule 2).
+25,services,40.00,MANUAL_REVIEW,"The same document is also attached to claim 21 (rule 9). Reviewer should check which of these claims is valid, so that the expense is paid only once."
+26,services,150.00,APPROVED,Online course and a technical book purchased. 150.00 EUR is within the 200.00 EUR limit for services (rule 4).
+27,services,100.00,APPROVED,Translation services for a contract bought for a client. 100.00 EUR is within the 200.00 EUR limit for services (rule 4).
+28,meal,40.00,REJECTED,40.00 EUR is over the 30.00 EUR limit for a meal (rule 1).
+29,other,45.00,MANUAL_REVIEW,"The claim is generic and the document only lists unnamed items (unclear business purpose, rule 7). Reviewer should check with the employee what was bought and for which business need."
+30,equipment,530.00,MANUAL_REVIEW,"530.00 EUR for equipment, software or services is over the 200.00 EUR limit for automatic approval (rule 4). Reviewer should check whether the purchase was needed and approved in advance."
+31,services,35.00,APPROVED,Coworking space day pass for a workday in Ljubljana. 35.00 EUR is within the 200.00 EUR limit for services (rule 4).
+32,transport,12.00,APPROVED,Bus ticket from Novi Sad to Belgrade for client meeting. Public transport is always approved (rule 2).
+33,transport,12.00,MANUAL_REVIEW,"The claim states a business meeting, but the taxi ride was at 3:10 AM on a Saturday, which makes it implausible (doubtful business purpose, rule 7). Reviewer should check with the employee whether the expense was really for business."
+34,equipment,150.00,APPROVED,Bought a monitor for work. 150.00 EUR is within the 200.00 EUR limit for equipment (rule 4).
+35,software,-12.00,MANUAL_REVIEW,"This is a credit note for -12.00 EUR (rule 10). Reviewer should check whether it cancels claim 38 (same vendor and amount), so that both are settled together."
+36,services,120.00,APPROVED,Room rental for a team workshop. 120.00 EUR is within the 200.00 EUR limit for services (rule 4).
+37,transport,59.90,APPROVED,Train ticket from Berlin to Hamburg for a client visit. Public transport is always approved (rule 2).
+38,software,12.00,APPROVED,CloudNote Pro monthly software subscription for December 2026. 12.00 EUR is within the 200.00 EUR limit for software (rule 4).
+39,transport,30.00,APPROVED,Monthly city transport pass for December 2026. Public transport is always approved (rule 2).
+40,meal,6.00,APPROVED,Bought breakfast pastry and yogurt for a business trip. 6.00 EUR is within the 30.00 EUR limit for a meal (rule 1).

@@ -1,0 +1,25 @@
+{
+  "rules": [
+    "Meal: at most 30 EUR. Meal with a client: at most 80 EUR, with the client's name stated.",
+    "Transport: public transport is always approved. Taxi is approved only when it is for business.",
+    "Accommodation: at most 120 EUR per night.",
+    "Equipment, software and services: up to and including 200 EUR is approved. Over 200 EUR goes to manual review.",
+    "Alcohol is not reimbursed.",
+    "Personal expenses are not reimbursed.",
+    "Every claim must have a clear business purpose.",
+    "The amount in the claim must match the document.",
+    "The same document submitted more than once goes to manual review.",
+    "A credit note (negative amount) goes to manual review."
+  ],
+  "limits_eur": {
+    "meal": 30.00,
+    "client_meal": 80.00,
+    "accommodation_per_night": 120.00,
+    "auto_approve": 200.00
+  },
+  "interpretation": {
+    "amount_mismatch": "MANUAL_REVIEW",
+    "unclear_purpose": "MANUAL_REVIEW",
+    "contradicted_purpose": "MANUAL_REVIEW"
+  }
+}
