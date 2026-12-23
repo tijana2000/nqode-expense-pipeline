@@ -1,4 +1,4 @@
-"""Compare results.csv with hand-labelled answers: python -m expense_pipeline.evaluate"""
+"""Compare results.csv with expected answers: python -m expense_pipeline.evaluate"""
 from __future__ import annotations
 
 import csv

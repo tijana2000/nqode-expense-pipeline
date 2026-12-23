@@ -34,7 +34,7 @@ This processes all claims, in about 4 minutes on the free tier. Other commands:
 | Command | What it does |
 |---|---|
 | `python -m expense_pipeline --only 17,33` | Tries a few claims and prints the result, saves nothing |
-| `python -m expense_pipeline.evaluate` | Compares `results.csv` with the hand-labelled answers |
+| `python -m expense_pipeline.evaluate` | Compares `results.csv` with the expected answers |
 | `python -m pytest` | Runs the tests, no key or network needed |
 
 The run writes two files:
@@ -139,7 +139,7 @@ The next full run matched all 40 answers. That run is the committed `results.csv
 
 ## Protecting against regressions (bonus)
 
-`tests/expected.csv` holds the answer I expect for all 40 claims, labelled by hand from the policy.
+`tests/expected.csv` holds the answer I expect for all 40 claims, set from the policy before the first run.
 The pipeline never reads it. `python -m expense_pipeline.evaluate` lists every difference. For any
 change to the prompt or model I would:
 
